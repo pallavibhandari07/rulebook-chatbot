@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Vector store / local data
+chroma_db/
+*.sqlite3
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
