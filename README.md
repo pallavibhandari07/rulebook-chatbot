@@ -31,7 +31,7 @@ A RAG-based AI chatbot built with **Python, Streamlit, Google Gemini API, and Ch
 
 ```bash
 git clone https://github.com/pallavibhandari07/rulebook-chatbot.git
-cd genai-rulebook-chatbot
+cd rulebook-chatbot
 ```
 
 ### 2. Create a Virtual Environment
